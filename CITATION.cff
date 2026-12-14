@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Unit non-response extrapolation — méthodes comparées"
+abstract: >
+  Pedagogical notebook series on extrapolation under unit non-response
+  at the area level, comparing ratio estimators, regression, small area
+  estimation (Fay-Herriot), multiple imputation (MICE), non-parametric
+  methods, validation and ensemble combination, with a worked example
+  on simulated and real Eurostat data.
+type: software
+authors:
+  - family-names: "[Nom]"
+    given-names: "[Prénom]"
+keywords:
+  - small area estimation
+  - multiple imputation
+  - unit non-response
+  - survey statistics
+  - extrapolation
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
